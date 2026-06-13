@@ -1,0 +1,1 @@
+export default function Home(){return <div>BD Patrimoine</div>}
